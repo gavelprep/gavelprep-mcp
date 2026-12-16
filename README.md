@@ -1,5 +1,7 @@
 # Gavel Prep MCP Server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-gavelprep-gavelprep-mcp-338d94f6/badge.svg)](https://www.tensorblock.co/mcp/servers/github-gavelprep-gavelprep-mcp-338d94f6)
+
 [![Gavel Prep MCP connector](https://glama.ai/mcp/connectors/com.gavelprep/gavel-prep/badges/score.svg)](https://glama.ai/mcp/connectors/com.gavelprep/gavel-prep)
 
 Public, read-only remote **Model Context Protocol (MCP)** server for [Gavel Prep](https://gavelprep.com) mobile exam prep apps covering **CIA, CPA, CFA, CMA, EA, FRM, CFP, and CAIA** on iOS and Android.
